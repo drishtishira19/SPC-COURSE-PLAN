@@ -1,21 +1,43 @@
 #include <stdio.h>
-
-int add(int a, int b)
+void hello();
+void goodbye();
+int main()
 {
-    return a + b;
+  hello();
+  goodbye();
+  return 0;
 }
+void hello(){
+    printf("hello\n");
+}
+void goodbye(){
+    printf("goodbye");
+}
+#include <stdio.h>
 
-void numberPrint(int n)
+
+void add(int n)
 {
     for (int i = 1; i <= n; i++)
     {
-        printf("%d", i);
+        printf("%d ", i);
     }
+    printf("\n");
+}
+void factorial(int n)
+{
+    int f=1;
+    for(int i=1;i<=n;i++)
+    {
+          f=i*f;
+    }
+    printf("Factorial %d", f);
 }
 
 int main()
 {
-    int num;
-    scanf("%d", &num);
-    numberPrint(num);
+    int x;
+    scanf("%d", &x);
+    add(x);
+    factorial(x);
 }
